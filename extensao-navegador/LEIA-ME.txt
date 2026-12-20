@@ -1,0 +1,69 @@
+STEAM - ARQUIVAR AMIGOS
+=======================
+
+O que faz
+---------
+Já vem ligado, sem precisar configurar nada:
+  - some com o painel inteiro "Amigos em jogo" (lista de amigos jogando e
+    "Ver todos os N amigos") da página de atividades da comunidade Steam
+  - some com o bloco inteiro "Amigos que jogam" das páginas de jogos da loja
+    (amigos que jogaram recentemente, no passado, lista de desejos e
+    "Ver atividade de amigos")
+Dá para desligar cada um no ícone da extensão.
+
+Extra: também esconde os amigos que você "arquivar" no SITE da Steam (steamcommunity.com e
+store.steampowered.com):
+  - painel "Amigos em jogo" na página de atividades e no perfil
+  - feed de atividades (publicações e comentários desse amigo)
+  - página com a lista de amigos
+  - blocos "Amigos que jogam" nas páginas de jogos da loja
+Não desfaz amizade e não muda nada na sua conta. É só visual, neste navegador.
+
+IMPORTANTE: o aplicativo da Steam no PC (inclusive a Biblioteca e o bloco
+"Amigos que também usam" dela) NÃO aceita extensões. Lá os amigos continuam
+aparecendo. A extensão só vale quando você abre a Steam pelo Chrome ou Opera GX.
+
+
+Como instalar no Google Chrome
+------------------------------
+1. Guarde esta pasta (steam-arquivar-amigos) num lugar fixo, por exemplo em
+   Documentos. Não apague a pasta depois, o navegador usa ela.
+2. Digite na barra de endereço:  chrome://extensions
+3. Ligue "Modo do desenvolvedor" (canto superior direito).
+4. Clique em "Carregar sem compactação" e escolha a pasta steam-arquivar-amigos.
+5. Clique no ícone de peça de quebra-cabeça ao lado da barra de endereço e
+   fixe "Steam - Arquivar Amigos" para ver o ícone.
+
+Como instalar no Opera GX
+-------------------------
+1. Digite na barra de endereço:  opera://extensions
+2. Ligue "Modo de desenvolvedor" (canto superior direito).
+3. Clique em "Carregar sem compactação" e escolha a pasta steam-arquivar-amigos.
+
+
+Como usar
+---------
+ARQUIVAR:
+  - Passe o mouse em cima de um amigo (ex.: em "Amigos em jogo") e clique no
+    iconezinho de caixa que aparece no canto. Ele some na hora.
+    Apareceu "Desfazer" embaixo da tela? Clique se arquivou errado.
+  - Ou abra o perfil do amigo e clique em "Arquivar amigo".
+  - Ou clique no ícone da extensão e cole o link do perfil dele.
+
+DESARQUIVAR:
+  - Clique no ícone da extensão e em "Restaurar" ao lado do nome.
+  - Ou abra o perfil dele e clique em "Desarquivar amigo".
+
+OPÇÕES (no ícone da extensão):
+  - "Esconder o painel Amigos em jogo" (ligado): tira o painel da comunidade.
+  - "Esconder o bloco Amigos que jogam" (ligado): tira o quadro das páginas
+    de jogos da loja.
+  - "Mostrar todos temporariamente": mostra os amigos arquivados sem apagar
+    sua lista.
+
+Já tinha instalado antes? Em chrome://extensions (ou opera://extensions)
+clique no botão de recarregar (seta circular) da extensão e atualize a
+página da Steam (F5).
+
+Se a Steam mudar o site e algum lugar voltar a mostrar um amigo arquivado,
+me mande um print daquela parte.

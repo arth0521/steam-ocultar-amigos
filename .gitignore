@@ -1,0 +1,4 @@
+# dados pessoais de cada usuário (lista de amigos e arquivados) - nunca enviar
+amigos.json
+arquivados.json
+__pycache__/

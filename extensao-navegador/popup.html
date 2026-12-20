@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Amigos arquivados</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Amigos arquivados <span id="count" class="count"></span></h1>
+  </header>
+
+  <section class="options">
+    <label class="toggle">
+      <input type="checkbox" id="hideInGame">
+      <span><b>Esconder o painel “Amigos em jogo”</b> inteiro na comunidade Steam</span>
+    </label>
+    <label class="toggle">
+      <input type="checkbox" id="hideBlock">
+      <span><b>Esconder o bloco “Amigos que jogam”</b> inteiro nas páginas de jogos da loja</span>
+    </label>
+    <label class="toggle">
+      <input type="checkbox" id="paused">
+      <span>Mostrar todos temporariamente (pausar)</span>
+    </label>
+  </section>
+
+  <form id="addForm" class="add">
+    <input id="addInput" type="text" placeholder="Link do perfil ou SteamID64" autocomplete="off" spellcheck="false">
+    <button type="submit">Arquivar</button>
+  </form>
+  <p id="addMsg" class="msg" hidden></p>
+
+  <ul id="list" class="list"></ul>
+  <p id="empty" class="empty" hidden>
+    Nenhum amigo arquivado.<br>
+    No site da Steam, passe o mouse sobre um amigo e clique no ícone de caixa, ou use o botão “Arquivar amigo” no perfil dele.
+  </p>
+
+  <footer>Só esconde no site da Steam neste navegador. Não desfaz amizade e não funciona no aplicativo da Steam.</footer>
+
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

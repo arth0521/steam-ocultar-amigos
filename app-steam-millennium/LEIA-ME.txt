@@ -1,0 +1,34 @@
+ARQUIVAR AMIGOS - APP DA STEAM (com Millennium)
+==============================================
+
+O que faz
+---------
+- Esconde amigos específicos ("arquivados") no app da Steam, sem desfazer
+  amizade:
+    * janela "Amigos e conversas"
+    * Comunidade: painel "Amigos em jogo", feed de atividades, comentários
+    * página "Amigos" da Comunidade
+    * Loja: fotos de amigos nas páginas de jogos
+- E, se você quiser, esconde para TODOS os amigos:
+    * painel "Amigos em jogo" na Comunidade
+    * bloco "Amigos que jogam / que também usam" na Biblioteca
+    * amigos nas páginas de jogos da Loja
+
+Como usar
+---------
+1. Dê dois cliques em "Arquivar Amigos.pyw".
+2. Dois cliques no nome do amigo marca/desmarca "Arquivado".
+   (Amigo novo que não está na lista? Use "Adicionar pelo link do perfil".)
+3. Clique em "Salvar e reiniciar a Steam". Pronto.
+
+Para desarquivar: abra o programa, dois cliques no nome de novo, salve.
+
+Observações
+-----------
+- Precisa do Millennium instalado e do tema "Ocultar Amigos" ativo
+  (Millennium > Temas > Ocultar Amigos > Usar). Já está ativo.
+- Na Biblioteca, a parte de amigos some inteira (opção acima); lá não dá para
+  esconder só um amigo.
+- Se o amigo trocar a foto, na janela de amigos ele ainda é achado pelo nome.
+- Atualizações da Steam podem mudar as telas. Se algo voltar a aparecer,
+  mande um print.

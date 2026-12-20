@@ -1,0 +1,99 @@
+/* Amigo arquivado: some da página */
+.sfa-hidden {
+  display: none !important;
+}
+
+/* Botão "arquivar" que aparece ao passar o mouse sobre um amigo */
+.sfa-row {
+  position: relative;
+}
+.sfa-btn {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  z-index: 50;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid #3d5a73;
+  border-radius: 4px;
+  background: rgba(23, 34, 46, 0.92);
+  color: #66c0f4;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+}
+.sfa-row:hover > .sfa-btn,
+.sfa-btn:focus-visible {
+  opacity: 1;
+}
+.sfa-btn:hover {
+  background: #66c0f4;
+  color: #10161d;
+  border-color: #66c0f4;
+}
+.sfa-btn svg {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+
+/* Botão na página de perfil */
+.sfa-profile-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0 0 0;
+  padding: 0 12px;
+  height: 30px;
+  border: 0;
+  border-radius: 2px;
+  background: rgba(103, 193, 245, 0.2);
+  color: #66c0f4;
+  font-family: "Motiva Sans", Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+.sfa-profile-btn:hover {
+  background: #66c0f4;
+  color: #10161d;
+}
+.sfa-profile-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Aviso rápido no canto da tela */
+.sfa-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  border-radius: 4px;
+  background: #171d25;
+  border: 1px solid #3d5a73;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6);
+  color: #dcdedf;
+  font-family: "Motiva Sans", Arial, Helvetica, sans-serif;
+  font-size: 13px;
+}
+.sfa-toast button {
+  border: 0;
+  background: none;
+  color: #66c0f4;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+}
+.sfa-toast button:hover {
+  text-decoration: underline;
+}
